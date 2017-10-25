@@ -7,4 +7,6 @@ The overarching guidelines for its design is to...
 
 * **Provide a managed experience**, that is, reduce the number of ways to do a specific thing; preferably to only one way. Inspired by apps on smartphones, this will likely mean a service style framework is provided/enforced by Samcmu, which generalizes a lot of tasks from configuration, permissions, updating, installation, etc. These can then be handled in a consistent way for all applications, while new services in the framework can also be provided by non-os applications.
 
+* **Specialize where the requirements are different**, e.g. why should everything be organized into "files" and "folders"? The "file"-system could be tailored to the specific kind of data stored, i.e. images in albums, and Documents in folders or 'cases'. Cases and albums probably don't have the same metadata needs, neither do images and Documents. Further, the way they are stored on disc can be optimized to that specific type of data. Concepts like runable applications, should not be presented as files, but managed through a common interface for starting, configuring, stopping, deleting, updating, extending, etc. Here, we might want the storage system to provide more sandbox-like storage.
+
 
